@@ -2,15 +2,13 @@ Welcome to the YandexLive wiki!
 
 Protecto UML de YandexLive plataforma audiovisual de series.
 
-https://github.com/Andrey8489/YandexLive
-
+https://app.genmymodel.com/personal/projects/_VQIH0O-XEe2WPKO9eknDFA
 
 Glosario
 
 Terminos
 
-
-Artistas:
+Artista:
 
 Descripción de los actores en una producción.
 Fotografías de los actores que participan.
