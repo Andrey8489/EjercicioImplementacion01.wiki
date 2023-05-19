@@ -58,7 +58,7 @@ Episodios y Serie: →Relacion: Agregacion
 
 Directores y Episodios: →Relacion: Agregacion
 
-(En edicion)
+
 
 
 
