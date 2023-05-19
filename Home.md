@@ -1,6 +1,6 @@
-Welcome to the YandexLive wiki!
+Welcome to the EjercicioImplementacion0 wiki!
 
-Protecto UML de YandexLive plataforma audiovisual de series.
+Protecto UML de EjercicioImplementacion0 plataforma audiovisual de series.
 
 https://app.genmymodel.com/personal/projects/_VQIH0O-XEe2WPKO9eknDFA
 
