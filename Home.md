@@ -2,7 +2,7 @@ Welcome to the EjercicioImplementacion01 wiki!
 
 Protecto UML de EjercicioImplementacion01 plataforma audiovisual de series.
 
-https://app.genmymodel.com/personal/projects/_VQIH0O-XEe2WPKO9eknDFA
+https://app.genmymodel.com/api/projects/_VQIH0O-XEe2WPKO9eknDFA/diagrams/_VQIH0--XEe2WPKO9eknDFA/svg
 
 Glosario
 
